@@ -1,0 +1,55 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+*.sublime-*
+
+# Logs & dumps
+*.log
+error_log
+debug.log
+core.*
+*.sql.gz
+*.sql.bak
+
+# PHP runtime
+*.pid
+*.cache
+.phpunit.result.cache
+.php_cs.cache
+
+# Composer (au cas où)
+/vendor/
+composer.lock
+
+# Node (au cas où)
+/node_modules/
+npm-debug.log
+yarn-error.log
+
+# Tests temporaires
+/tmp/
+*.tmp
+
+# Sessions PHP locales (jamais en repo)
+sess_*
+PHPSESSID*
+
+# Uploads utilisateurs (laisser le dossier mais pas son contenu)
+/uploads/*
+!/uploads/.gitkeep
+
+# Backups éventuels
+*.bak
+*.orig
+*.swp
+*.swo
+
+# Le sample SQL est versionné, mais pas les dumps personnels
+*-backup.sql
+dump-*.sql
