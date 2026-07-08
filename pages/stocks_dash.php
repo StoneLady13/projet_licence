@@ -107,23 +107,25 @@ function fmt($n) { return number_format($n, 0, ',', ' '); }
 
             <hr style="margin:16px 0;">
 
-            <table class="table" style="margin:0;">
-                <tr>
-                    <td style="border:0;padding:6px 0;">Valeur stock FIFO</td>
-                    <td style="border:0;padding:6px 0;text-align:right;"><b><?= fmt($valFifo) ?> FCFA</b></td>
-                </tr>
-                <tr>
-                    <td style="border:0;padding:6px 0;">Valeur stock CUMP</td>
-                    <td style="border:0;padding:6px 0;text-align:right;"><b><?= fmt($valCump) ?> FCFA</b></td>
-                </tr>
-                <tr>
-                    <td style="border:0;padding:6px 0;">Écart</td>
-                    <td style="border:0;padding:6px 0;text-align:right;">
-                        <span class="badge <?= $ecart >= 0 ? 'bg-success' : 'bg-danger' ?>">
-                            <?= ($ecart >= 0 ? '+' : '') . fmt($ecart) ?> FCFA
-                        </span>
-                    </td>
-                </tr>
+            <table class="table kv-table" style="margin:0;">
+                <tbody>
+                    <tr>
+                        <td>Valeur stock FIFO</td>
+                        <td style="text-align:right;"><b><?= fmt($valFifo) ?> FCFA</b></td>
+                    </tr>
+                    <tr>
+                        <td>Valeur stock CUMP</td>
+                        <td style="text-align:right;"><b><?= fmt($valCump) ?> FCFA</b></td>
+                    </tr>
+                    <tr>
+                        <td>Écart</td>
+                        <td style="text-align:right;">
+                            <span class="badge <?= $ecart >= 0 ? 'bg-success' : 'bg-danger' ?>">
+                                <?= ($ecart >= 0 ? '+' : '') . fmt($ecart) ?> FCFA
+                            </span>
+                        </td>
+                    </tr>
+                </tbody>
             </table>
         </div>
     </div>

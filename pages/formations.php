@@ -24,7 +24,7 @@ if (isset($_GET['action'])) {
         echo '<div class="table-wrap" style="border:0;border-radius:0;border-top:1px solid var(--slate-200);">';
         echo '<table class="table"><thead><tr>';
         echo '<th style="width:36px;"><input type="checkbox" id="allForm"></th>';
-        echo '<th>ID</th><th>Code</th><th>Libellé</th><th>Étudiants</th>';
+        echo '<th>Code</th><th>Libellé</th><th>Étudiants</th>';
         echo '<th style="width:140px;text-align:right;">Actions</th></tr></thead><tbody>';
 
         foreach ($items as $f) {
@@ -36,7 +36,6 @@ if (isset($_GET['action'])) {
 
             echo "<tr>
                 <td><input type='checkbox' class='cb' value='$id'></td>
-                <td><span class='badge bg-slate'>#$id</span></td>
                 <td><span class='badge bg-primary'>$code</span></td>
                 <td><b>$lib</b></td>
                 <td><span class='badge bg-info'>$nb étudiant(s)</span></td>

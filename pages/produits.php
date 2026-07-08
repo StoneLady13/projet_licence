@@ -28,7 +28,7 @@ if (isset($_GET['action'])) {
         echo '<div class="table-wrap" style="border:0;border-radius:0;border-top:1px solid var(--slate-200);">';
         echo '<table class="table"><thead><tr>';
         echo '<th style="width:36px;"><input type="checkbox" id="allProd"></th>';
-        echo '<th>ID</th><th>Libellé</th><th>Stock</th><th>CUMP</th><th>Prix vente</th><th>Marge</th><th>Seuil</th><th>Exp.</th>';
+        echo '<th>Libellé</th><th>Stock</th><th>CUMP</th><th>Prix vente</th><th>Marge</th><th>Seuil</th><th>Exp.</th>';
         echo '<th style="width:140px;text-align:right;">Actions</th>';
         echo '</tr></thead><tbody>';
 
@@ -49,7 +49,6 @@ if (isset($_GET['action'])) {
 
             echo "<tr>
                 <td><input type='checkbox' class='cb' value='{$p['idProduit']}'></td>
-                <td><span class='badge bg-slate'>#{$p['idProduit']}</span></td>
                 <td><b>$lib</b></td>
                 <td>$stockBadge</td>
                 <td>" . number_format($cump, 0, ',', ' ') . "</td>

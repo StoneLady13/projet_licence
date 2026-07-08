@@ -23,7 +23,7 @@ if (isset($_GET['action'])) {
         echo '<div class="table-wrap" style="border:0;border-radius:0;border-top:1px solid var(--slate-200);">';
         echo '<table class="table"><thead><tr>';
         echo '<th style="width:36px;"><input type="checkbox" id="allRev"></th>';
-        echo '<th>ID</th><th>Motif</th><th>Montant</th>';
+        echo '<th>Motif</th><th>Montant</th>';
         echo '<th style="width:140px;text-align:right;">Actions</th></tr></thead><tbody>';
 
         foreach ($items as $r) {
@@ -34,7 +34,6 @@ if (isset($_GET['action'])) {
 
             echo "<tr>
                 <td><input type='checkbox' class='cb' value='$id'></td>
-                <td><span class='badge bg-slate'>#$id</span></td>
                 <td><b>$motif</b></td>
                 <td><b class='text-success'>+ " . number_format($montant, 0, ',', ' ') . " FCFA</b></td>
                 <td style='text-align:right;white-space:nowrap;'>

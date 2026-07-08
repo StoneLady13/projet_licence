@@ -57,11 +57,10 @@ function fmt($n){ return number_format($n,0,',',' '); }
         <?php if(count($topRev) > 0): ?>
         <div class="table-wrap" style="border:0; border-radius:0;">
             <table class="table">
-                <thead><tr><th>ID</th><th>Motif</th><th style="text-align:right;">Montant</th></tr></thead>
+                <thead><tr><th>Motif</th><th style="text-align:right;">Montant</th></tr></thead>
                 <tbody>
                     <?php foreach($topRev as $r): ?>
                     <tr>
-                        <td><span class="badge bg-slate">#<?= $r['idRevenu'] ?></span></td>
                         <td><b><?= htmlspecialchars($r['motifRevenu']) ?></b></td>
                         <td style="text-align:right;"><span class="text-success"><b><?= fmt($r['montantRevenu']) ?></b> FCFA</span></td>
                     </tr>
@@ -78,3 +77,26 @@ function fmt($n){ return number_format($n,0,',',' '); }
         <div class="card-header-flex">
             <div>
                 <h3 class="card-title"><i class="fa fa-fire text-danger"></i> Top 5 Dépenses</h3>
+                <p class="card-sub">Les sorties les plus importantes</p>
+            </div>
+        </div>
+        <?php if(count($topDep) > 0): ?>
+        <div class="table-wrap" style="border:0; border-radius:0;">
+            <table class="table">
+                <thead><tr><th>Motif</th><th style="text-align:right;">Montant</th></tr></thead>
+                <tbody>
+                    <?php foreach($topDep as $d): ?>
+                    <tr>
+                        <td><b><?= htmlspecialchars($d['motifDep']) ?></b></td>
+                        <td style="text-align:right;"><span class="text-danger"><b>- <?= fmt($d['montantDep']) ?></b> FCFA</span></td>
+                    </tr>
+                    <?php endforeach; ?>
+                </tbody>
+            </table>
+        </div>
+        <?php else: ?>
+        <div class="empty"><i class="fa fa-inbox"></i> Aucune dépense enregistrée.</div>
+        <?php endif; ?>
+    </div>
+
+</div>

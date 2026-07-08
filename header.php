@@ -84,6 +84,8 @@ $inAdmin    = in_array($currentPage, ['users','parametres_entreprise']);
 </script>
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" defer></script>
+<!-- crud.js doit être chargé AVANT le contenu pour que loadXxx() au démarrage trouve crudFetch/tableLoading/toast -->
+<script src="js/crud.js"></script>
 </head>
 <body>
 

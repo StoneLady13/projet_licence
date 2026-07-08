@@ -53,3 +53,17 @@ PHPSESSID*
 # Le sample SQL est versionné, mais pas les dumps personnels
 *-backup.sql
 dump-*.sql
+
+# Fichiers temporaires Office/Word
+~$*
+*.docx
+
+# Raccourcis Windows
+*.lnk
+
+# Rapport de stage (documents et scripts locaux)
+chapitre*.txt
+generate_*.ps1
+guide_diagrammes_code.txt
+rapport_final/
+

@@ -33,7 +33,6 @@
 <!-- Toast stack mount point (auto-created by crud.js if missing) -->
 <div id="toast-stack" class="toast-stack"></div>
 
-<script src="js/crud.js"></script>
 <script src="js/theme.js" defer></script>
 <script src="js/command_palette.js" defer></script>
 <script src="js/notifications.js" defer></script>
